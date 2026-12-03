@@ -49,6 +49,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 - [The Illustrated TLS 1.3 Connection](https://tls13.xargs.org/)
 - [DeviceAndBrowserInfo](https://deviceandbrowserinfo.com/)
 - [BrowserLeaks](https://browserleaks.com/)
+- [FPLeak](https://fpleak.com/) - Free browser fingerprint and leak test. Server-side JA3/JA4 TLS, HTTP/2, QUIC (over real HTTP/3) and TCP/IP (p0f) fingerprints, DNS and WebRTC leak tests, side-by-side profile comparison
 - [Browserize (privacy check)](https://privacycheck.sec.lrz.de/)
 - [bot-detector](https://bot-detector.rebrowser.net/) - demo of CDP leaks
 - [Cloudflare connection tool (Enterprise only)](https://cfdata.lol/tools/connection/) - shows CF management score (Enterprise only)
