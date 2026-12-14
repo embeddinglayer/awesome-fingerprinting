@@ -39,6 +39,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 
 ## Sites
 
+- [Fingerprint](https://fprint.morgunov.tech/) - Browser privacy check: what a website learns about you while a page opens, in six steps on your real data, with what to do at each step
 - [FCaptcha demo](https://webdecoy.com/product/fcaptcha-demo/) - Interactive demo of an open-source, self-hosted CAPTCHA that combines browser automation and behavioral signals with proof of work to detect AI agents operating browsers
 - [WebDecoy JA4 decoder](https://webdecoy.com/ja4-fingerprint-format/) - Browser-based decoder for the readable JA4 TLS client fingerprint prefix, with field definitions and public examples
 - [AmIUnique](https://amiunique.org/)
