@@ -94,6 +94,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 - [Bulldozer thesis](https://github.com/ceres-c/bulldozer/blob/master/thesis.pdf)
 - [Surreptitious Software by Christian Collberg](https://www.amazon.com/dp/0321549252) (ISBN: `0321549252`)
 - [Mouse-Synthesizer](https://github.com/MIMIC-LOGICS/Mouse-Synthesizer) - The most advanced mouse movement synthesizer based on the human hand biometric theory.
+- [Browser fingerprinting state of the art 2026](https://alexi.sh/posts/browser-fingerprinting-state-art-2026) - Overview of active and passive fingerprinting vectors, entropy estimates from published research, defenses and a browser decision matrix.
 
 ## Fingerprinting Evasion
 
