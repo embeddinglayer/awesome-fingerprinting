@@ -50,6 +50,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 - [DeviceAndBrowserInfo](https://deviceandbrowserinfo.com/)
 - [BrowserLeaks](https://browserleaks.com/)
 - [Browserize (privacy check)](https://privacycheck.sec.lrz.de/)
+- [Frame Leak Test](https://frameprivacy.com/leak-test) - Free browser test that shows how identifiable the browser setup is, alongside DNS, WebRTC, and IPv6 leak checks and Global Privacy Control status, with no account required
 - [bot-detector](https://bot-detector.rebrowser.net/) - demo of CDP leaks
 - [Cloudflare connection tool (Enterprise only)](https://cfdata.lol/tools/connection/) - shows CF management score (Enterprise only)
 - [Brave Farbling demo](https://dev-pages.bravesoftware.com/fingerprinting/farbling.html)
