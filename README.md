@@ -55,6 +55,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 - [Brave Farbling demo](https://dev-pages.bravesoftware.com/fingerprinting/farbling.html)
 - [Chrome Extension Fingerprinting](https://fpmon.github.io/fingerprinting-monitor/)
 - [SneakerDev Discord](https://discord.gg/sneakerdev)
+- [What Your Browser Leaks Checker (Atavacron Labs)](https://atavacron.com/headers/) - Shows the request headers, IP and network details, TLS and bot signals, and browser details your browser sends, each explained in plain English
 
 ## Research
 
