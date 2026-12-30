@@ -116,6 +116,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 | [CamouFox](https://github.com/daijro/camoufox)                                             | Gecko Based Anti-Detect Browser                                               | C++        |
 | [Clearcote](https://github.com/clearcotelabs/clearcote-browser)                            | Chromium Based Anti-Detect Browser                                            | C++        |
 | [Browsersmith](https://github.com/jverneuer/browsersmith)                                  | Browser-identical TLS/HTTP/2 fingerprint impersonation stack for Node.js      | Typescript |
+| [mimicry](https://github.com/roachadam/mimicry)                                            | HTTP client matching browser TLS, HTTP/2, HTTP/3 and header order; Python and Node SDKs | Golang     |
 
 ## Other
 
