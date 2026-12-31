@@ -66,6 +66,7 @@ Please read the [contributions](#contribute) section before opening a pull req
 - [Fingerprinting Evasive Bots](https://arxiv.org/pdf/2406.07647)
 - [Blog: How anti-fingerprinting extensions tend to make fingerprinting easier](https://palant.info/2020/12/10/how-anti-fingerprinting-extensions-tend-to-make-fingerprinting-easier/)
 - [Blog: Detecting Headless Browsers](https://antoinevastel.com/javascript/2020/02/09/detecting-web-bots.html)
+- [Blog: How Browser Fingerprinting Works](https://versatilesparks.qzz.io/blog/browser-fingerprint-primer/) - The four categories of environment signals a browser broadcasts, and why predictable environments matter
 - [Blog: Detecting Puppeteer through JS Execution](https://antoinevastel.com/javascript/2019/06/10/monitor-js-execution.html)
 - [Reddit: Inside reCAPTCHA's development](https://www.reddit.com/r/programming/comments/10755l2/reverse_engineering_tiktoks_vm_obfuscation_part_2/j3lwqbc/?context=3)
 - [WebGPU Fingerprinting Attacks](https://arxiv.org/pdf/2401.04349)
